@@ -1,4 +1,5 @@
 # Voice Chatbot
+Takes audio file from the user to convert it into text via whisper which then sends it to an LLM as input, the LLM then gives a text response which gets converted to sound via Text to speech which is released as an audio file
 
 Record voice → Whisper → LLM → TTS reply
 
